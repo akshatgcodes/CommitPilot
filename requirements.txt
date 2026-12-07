@@ -24,11 +24,11 @@ h11==0.16.0
     #   httpcore2
 httpcore==1.0.9
     # via httpx
-httpcore2==2.16.2 ; sys_platform != 'emscripten'
+httpcore2==2.17.1 ; sys_platform != 'emscripten'
     # via httpx2
 httpx==0.29.0
     # via langchain-core
-httpx2==2.16.2
+httpx2==2.17.1
     # via
     #   langsmith
     #   openai
@@ -46,17 +46,17 @@ jsonpatch==1.48
     # via langchain-core
 jsonpointer==3.12
     # via jsonpatch
-langchain-core==1.8.5
+langchain-core==1.9.0
     # via
     #   commitpilot
     #   langchain-openai
-langchain-openai==1.8.5
+langchain-openai==1.8.6
     # via commitpilot
 langchain-protocol==0.0.22
     # via langchain-core
-langsmith==0.16.2
+langsmith==0.16.7
     # via langchain-core
-openai==3.60.0
+openai==3.63.0
     # via langchain-openai
 orjson==3.13.0 ; platform_python_implementation != 'PyPy'
     # via langsmith
@@ -72,13 +72,13 @@ pydantic==2.14.4
     #   pydantic-settings
 pydantic-core==2.50.5
     # via pydantic
-pydantic-settings==2.16.3
+pydantic-settings==2.16.4
     # via commitpilot
 python-dotenv==1.2.4
     # via pydantic-settings
 pyyaml==6.0.4
     # via langchain-core
-regex==2026.11.25
+regex==2026.12.2
     # via tiktoken
 requests==2.34.2
     # via
