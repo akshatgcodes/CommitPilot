@@ -40,23 +40,23 @@ idna==3.22
     #   httpx
     #   httpx2
     #   requests
-jiter==0.19.0
+jiter==0.21.0
     # via openai
-jsonpatch==1.48
+jsonpatch==1.49
     # via langchain-core
 jsonpointer==3.12
     # via jsonpatch
-langchain-core==1.9.4
+langchain-core==1.9.5
     # via
     #   commitpilot
     #   langchain-openai
-langchain-openai==1.8.8
+langchain-openai==1.8.11
     # via commitpilot
 langchain-protocol==0.0.22
     # via langchain-core
-langsmith==0.16.12
+langsmith==0.18.0
     # via langchain-core
-openai==3.66.0
+openai==3.72.0
     # via langchain-openai
 orjson==3.13.0 ; platform_python_implementation != 'PyPy'
     # via langsmith
@@ -76,7 +76,7 @@ pydantic-settings==2.16.4
     # via commitpilot
 python-dotenv==1.2.4
     # via pydantic-settings
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via langchain-core
 regex==2026.12.10
     # via tiktoken
@@ -115,7 +115,7 @@ typing-inspection==0.4.5
     # via
     #   pydantic
     #   pydantic-settings
-urllib3==2.8.0
+urllib3==2.8.1
     # via requests
 uuid-utils==0.19.0
     # via
